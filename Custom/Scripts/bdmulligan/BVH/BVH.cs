@@ -8,7 +8,7 @@ using MVR.FileManagementSecure;
 namespace bdmulligan {
 
 /*
-    bdmulligan.BVH 1.0.0
+    bdmulligan.BVH 1.0.0 beta
 
     Free plugin. Imports a BVH onto a Person, bakes it, and exports Person
     animation as BVH. Tested with Cascadeur.
@@ -17,7 +17,7 @@ namespace bdmulligan {
       Original BVH Player by ElkVR, with extensions by VRAdultFun (CC BY 3.0).
       Export rest-pose compensation adapted from Eosin's 5-step system
       (VRRenderer, CC BY-SA).
-    Changes: trimmed UI, corrected BVH handedness and rest-pose handling,
+    Changes: trimmed UI, per-bone rest-pose compensation on import,
       frame-accurate bake and export timing, BVH export.
 
     Licence: CC BY-SA 4.0

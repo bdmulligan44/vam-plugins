@@ -4,7 +4,7 @@ Free, open plugins for VaM. Each one has its own folder, README and licence.
 
 | Plugin | What it does | Status | Licence |
 | --- | --- | --- | --- |
-| [BVH](Custom/Scripts/bdmulligan/BVH/) | Imports BVH animation onto a Person with corrected rotations; bakes it; exports BVH | Beta | CC BY-SA 4.0 |
+| [BVH](Custom/Scripts/bdmulligan/BVH/) | Imports BVH animation onto a Person; bakes it; exports BVH | 1.0.0 beta | CC BY-SA 4.0 |
 
 ## Install
 

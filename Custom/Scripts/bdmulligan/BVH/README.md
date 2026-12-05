@@ -1,15 +1,16 @@
 # bdmulligan.BVH — BVH import and export for Virt-a-Mate
 
-**Beta.** The basics work; the UI is plain on purpose. Bug reports are welcome in
+**1.0.0 beta.** The basics work; the UI is plain on purpose. Bug reports are welcome in
 [Issues](https://github.com/bdmulligan44/vam-plugins/issues).
 
-BVH files from Character Creator, Cascadeur and other tools tend to land wrong in VaM:
-twisted limbs and an offset pose. This plugin fixes the two causes:
+BVH files from Cascadeur and other tools tend to land wrong in VaM: twisted limbs
+and an offset pose. The cause is the rest pose. The BVH bind pose and VaM's rest
+pose differ, so the plugin compensates for that per bone before applying each
+frame's rotation.
 
-- **Handedness.** BVH is right-handed and Unity is left-handed. The conversion now
-  mirrors the rotation correctly instead of flipping all three angles.
-- **Rest pose.** The BVH bind pose and VaM's rest pose differ, and the plugin now
-  compensates for that per bone.
+BVH is right-handed and Unity is left-handed. The conversion between them gives
+the same result as the original ElkVR plugin. It is written differently here, but
+it was never the problem.
 
 It also goes the other way. Bake an animation onto a Person, then **Export BVH** to take
 it into Cascadeur or another tool.
@@ -54,7 +55,7 @@ This is a fork. The hard parts started with other people's work:
 - **Eosin**: the export rest-pose compensation is adapted from Eosin's VRRenderer.
   CC BY-SA.
 
-Changes in this fork: corrected handedness and rest-pose handling, frame-accurate
+Changes in this fork: per-bone rest-pose compensation on import, frame-accurate
 bake and export timing, BVH export, and a trimmed UI.
 
 ## Licence
