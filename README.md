@@ -6,6 +6,7 @@ Free, open plugins for VaM. Each one has its own folder, README and licence.
 | --- | --- | --- | --- |
 | [BVH](Custom/Scripts/bdmulligan/BVH/) | Imports BVH animation onto a Person; bakes it; exports BVH | 1.0.0 beta | CC BY-SA 4.0 |
 | [ExpressionStack](Custom/Scripts/bdmulligan/ExpressionStack/) | Trigger-driven facial emotions: named states with three intensity levels, driven by any trigger | 1 beta ([Hub](https://hub.virtamate.com/resources/70875/)) | CC BY 4.0 |
+| [RelaxAndFilter](Custom/Scripts/bdmulligan/RelaxAndFilter/) | Cleans up Timeline clips: Filter thins keys onto an even grid, Relax lets physics settle each pose. Needs Timeline | 1 beta | CC BY 4.0 |
 
 ## Install
 
