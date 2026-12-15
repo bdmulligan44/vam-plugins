@@ -38,7 +38,7 @@ Walkthrough video: <https://youtu.be/66gucvrBspQ>
    - `Set State: <name>` starts that state at Level 1.
    - `Push: <name> 2` and `Push: <name> 3` push to a higher level, which settles back
      to Level 1.
-   - `Set State: None` returns the face to neutral.
+   - `Set State: None` fades the expression out.
 
 Templates are saved in `Saves/PluginData/ExpressionStack/templates` and single states in
 `Saves/PluginData/ExpressionStack/states`.
@@ -50,9 +50,21 @@ different there.
 
 ## Known limits
 
-- Beta.
-- If a Person also has lip-sync, leave mouth, jaw and viseme morphs out of their states,
-  or the two will fight over the mouth.
+- It's a beta. Details may change in later versions.
+- It ships with no expressions. A new plugin starts with one empty state, `Neutral`, and
+  you build the faces.
+- A template holds at most 6 states, and templates can't be swapped while a scene runs.
+- There's no button to add or rename a state. Edit the template CSV and load it. A
+  trigger bound to an old name stays bound but does nothing until you pick it again.
+- It turns off Auto Expressions on that Person while it runs, and restores the setting when
+  the plugin is removed.
+- Don't run it alongside another expression plugin on the same Person. They fight over the
+  same morphs.
+- Person atoms only. A scene always starts at None. Triggers fired during a blend are
+  dropped, not queued.
+- Lip-sync keeps working on a Person running ExpressionStack. How expressions look while
+  the character speaks hasn't been checked, so leave mouth and jaw morphs out of a talking
+  character's states.
 
 ## Credits
 
